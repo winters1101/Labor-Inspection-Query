@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 07:38",
+ "updatedAt": "2026-12-19 07:42",
  "source": "https://apiservice.mol.gov.tw/OdService/download/A17000000J-030225-svj",
  "municipalities": [
   "臺北市",
@@ -153,7 +153,7 @@
    "maxDate": 20241231
   },
   "2025": {
-   "count": 8979,
+   "count": 8980,
    "minDate": 20250102,
    "maxDate": 20251231
   },
@@ -163,5 +163,5 @@
    "maxDate": 20261208
   }
  },
- "total": 87110
+ "total": 87111
 }
